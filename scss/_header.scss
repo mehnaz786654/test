@@ -1,0 +1,110 @@
+.header{
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;       
+    background: transparent;
+    .main-header {
+    width: 100%;
+    padding: 20px 30px;
+    display: flex; 
+        justify-content: space-between;
+        align-items: center;
+        .container-1440{
+            justify-content: space-between;
+        }
+}
+
+   .header-left-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    li {
+   
+ margin-right: 30px;
+ &:last-child {
+    margin-right: 0;
+}
+     a{
+        text-transform: uppercase;
+    white-space: nowrap;
+     }
+    }
+
+
+}
+.header-logo {
+    width: 130px; 
+    height: 130px;
+    object-fit: contain;
+}
+.header-right-icons{ 
+    li {
+    margin-left: 20px;
+    width: 24px; 
+    height: 24px;
+    &:first-child {
+    margin-left: 0;
+}
+a{
+    display: inline-block;
+    width: 100%; 
+    height: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.icon-search {
+    background-image: url("../assets/icons/search.svg");
+}
+.icon-user {
+    background-image: url("../assets/icons/user.svg");
+}
+.icon-heart {
+    background-image: url("../assets/icons/heart.svg");
+}
+.icon-bag {
+    background-image: url("../assets/icons/bag.svg");
+}
+}
+}
+.mobile-hamburger{display: none;
+}
+@media (max-width: 991px) {
+    .mobile-hamburger { display: block;}
+    .header-left-links{
+        display: none;
+    }
+  }
+}
+.header.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #F7EEDE;
+    animation: slideDown 0.4s ease;
+    .main-header{padding: 10px 30px;}
+    .header-left-links li a {
+    color: #073326;
+}
+.header-logo {
+    width: 60px;
+    height: 60px;
+}
+.icon-search {
+    background-image: url(../assets/icons/search-green.svg) !important;
+}
+.icon-user {
+    background-image: url(../assets/icons/user-green.svg) !important;
+}
+.icon-heart {
+    background-image: url(../assets/icons/heart-green.svg) !important;
+}
+.icon-bag {
+    background-image: url(../assets/icons/bag-green.svg) !important;
+}
+}
