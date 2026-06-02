@@ -18,32 +18,110 @@
         <div class="main-header">
         <div class="container-1440 flex-align-center">
            <nav class="header-navigation">
-            <ul class="header-left-links">
-                <li><a href="#">SHOP AMORIQ</a></li>
-                <li><a href="#">SKIN PROFILE QUIZ</a></li>
-                <li><a href="#">LOVE OUR SKIN STORY</a></li>
-            </ul>
-        </nav>
-        <div class="mobile-hamburger">
+            <div class="mobile-hamburger">
                <img src="assets/icons/icon-nav-menu-burger-white.png">
             </div>
+            <ul class="header-left-links">
+                <li class="nav-link big-area"><a href="#">SHOP AMORIQ</a>
+                <div class="big-menu">
+        <div class="container">
+            <div class="column">
+                <h3>Skin Concern</h3>
+                <ul>
+                    <li><a href="#">Dryness</a></li>
+                    <li><a href="#">Dullness & Texture</a></li>
+                    <li><a href="#">Finelines & Wrinkles</a></li>
+                    <li><a href="#">Dark spots & Uneven Skin Tone</a></li>
+                    <li><a href="#">Congestion, Oil Productions & Blackheads</a></li>
+                    <li><a href="#">Free-Radical Protection</a></li>
+                    <li><a href="#">Thinning & Loose Skin</a></li>
+                    <li><a href="#">Eye Puffiness & Dark Circles</a></li>
+                    
+                    
+                </ul>
+            </div>
+            <div class="column">
+                <h3>Rituals</h3>
+                <ul>
+                    <li><a href="#">The Lux Ritual</a></li>
+                    <li><a href="#">The Glow Ritual</a></li>
+                    <li><a href="#">The Clarifying Ritual</a></li>
+                    <li><a href="#">The Minimalist Ritual</a></li>
+                    <li><a href="#">The Cleansing Ritual</a></li>
+                    <li><a href="#">The Nourishing Hair Bar Duo</a></li>
+                    <li><a href="#">The Nourishing Hair Bar Trio</a></li>
+                     <li><a href="#">Silk Cleanse Body Bar Duo</a></li>
+                </ul>
+            </div>
+            <div class="column">
+                <h3>Face</h3>
+                <ul>
+                    <li><a href="#">Cleansers</a></li>
+                    <li><a href="#">Toners & Elixirs</a></li>
+                    <li><a href="#">Serums & Treatments</a></li>
+                    <li><a href="#">Lip Care</a></li>
+                    <li><a href="#">Eye Care</a></li>
+                </ul>
+            </div>
+            <div class="column">
+                <h3>Hairphoria</h3>
+                <ul>
+                    <li><a href="#">Nourishing Shampoo</a></li>
+                    <li><a href="#">Nourishing Conditioner</a></li>
+                    <li><a href="#">Nourishing Hairlixir</a></li>
+                    
+                </ul>
+                <div class="column">
+                <h3>Body Bars</h3>
+                <ul>
+                    <li><a href="#">Silk Cleanse Body Bar</a></li>
+                    <li><a href="#">Silk Cleanse Body Bar With Luffa Center</a></li>
+                    <li><a href="#">Silk Cleanse Body Bar Duo</a></li>
+                    
+                </ul>
+            </div>
+            </div>
+        </div>
+    </div></li>
+                <li class="nav-link"><a href="#">SKIN PROFILE QUIZ</a></li>
+                <li class="nav-link"><a href="#">LOVE OUR SKIN STORY</a>
+                <ul class="dropdown-menu">
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">The Amōriq process</a></li>
+                <li><a href="#">Sustainability</a></li>
+                <li><a href="#">Ingredient Glossary</a></li>
+            </ul></li>
+            </ul>
+        </nav>
+        <div class="logo-section">
           <div class="header-logo">
         <a href="">
             <img src="assets/images/logo-mark.png" class="logo logoImage" alt="BillieBars Logo"> </a>
-      </div>
+      </div></div>
       <div class="header-right-icons">
             <ul class="flex-align-center">
                 <li><a href="#" class="icon-search" title="Search"></a></li>
                 <li><a href="#" class="icon-user" title="Profile"></a></li>
                 <li><a href="#" class="icon-heart" title="Cart"></a></li>
-                <li><a href="#" class="icon-bag" title="Cart"></a></li>
+                <li class="bag-wrapper"><a href="#" class="icon-bag" title="Cart"></a><span class="bag-count">0</span></li>
             </ul>
         </div>
        
      </div>
         </div>
     </header>
-    
+    <!-- search overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <h3>Start Typing & Hit Enter</h3>
+            <div class="search-input-wrapper">
+                <input type="text" placeholder="Search anything">
+                <span class="search-icon-btn">
+        <img src="assets/icons/search-green.svg" alt="search">
+    </span>
+                </div>
+        </div>
+    </div>
 
     <main>
         <!-- Hero Section -->
@@ -65,7 +143,7 @@
         <div class="story-top-img-section">
             <img src="assets/images/RS Lux Ritual Set 1.jpg">
         </div>
-        <div class="story-three-column-section flex-align-center">
+        <div class="story-three-column-section">
             <div class="story-column">
                 <div class="img-section">
                     <img src="assets/images/graphic-respectful.jpg">
@@ -97,7 +175,6 @@
 </div>
 <!-- Benefits Section -->
 <div class="benefits-section">
-    <div class="container-1440 flex-align-center benefits-wrapper">
         <div class="left img-section">
             <img src="assets/images/benefit-left-img.png">
         </div>
@@ -118,8 +195,6 @@
         <div class="right img-section">
             <img src="assets/images/benefit-right-img.png">
         </div>
-
-    </div>
 </div>
 <!-- Bestsellers Main Section -->
 <div class="half-image-half-products-section">
@@ -174,7 +249,7 @@
 <div class="three-column-slider-section">
     <div class="container-1440">
         <h2>Meet Our Rituals</h2>
-        <div class="mySwiper">
+        <div class="mySwiper" style="overflow: hidden;">
             <div class="swiper-wrapper">
                 <div class="card swiper-slide">
                     <div class="image-section">
@@ -371,12 +446,12 @@
         prevEl: ".slider-arrow-prev",
       },
       breakpoints: {
-        768: {
+        480: {
             slidesPerView: 2,
             spaceBetween: 25
         },
 
-        992: {
+        768: {
             slidesPerView: 3,
             spaceBetween: 30 
         }

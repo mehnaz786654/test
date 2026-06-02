@@ -8,7 +8,10 @@
     background-color: #713A0D;
     padding: 100px 80px;
     @media (max-width: 991px) {
-         padding: 80px 50px;
+         padding: 80px 40px;
+    }
+     @media (max-width: 600px) {
+         padding: 80px 20px;
     }
     .story-top-img-section {
     width: 100%;
@@ -17,19 +20,28 @@
     margin-bottom: 40px; 
 }
 .story-three-column-section {
-    justify-content: space-between;
-    @media (max-width: 803px) {
-        flex-wrap: wrap;
-    }
+    justify-content: center;
+    flex-direction: row;
+    display: flex;
+    flex-wrap: wrap;
     .story-column {
     margin-right: 40px; 
     display: flex;
     flex-direction: column;
     align-items: center;    
     text-align: center; 
-    @media (max-width: 803px) {
-        margin-right: 0px;
-        margin-bottom: 30px;
+    width: calc((100% - 80px) / 3);
+    @media (max-width: 800px) {
+        width: calc((100% - 40px) / 2);
+        margin-bottom: 40px;
+        &:nth-child(2){
+            margin-right: 0;
+        }
+    }
+    @media (max-width: 480px) {
+            width: 100%;
+        margin-bottom: 40px;
+        margin-right: 0;
     }
     &:last-child{
         margin: 0;
@@ -39,6 +51,10 @@
     height: 200px;      
     border-radius: 50%;  
     overflow: hidden; 
+     @media (max-width: 600px) {
+        width: 150px;       
+    height: 150px;
+     }
 } 
  .content{
      h3 {
@@ -60,6 +76,17 @@
             margin: 0 auto;
             padding: 120px 0;
             text-align: center;
+            @media (max-width: 1199px) {
+                max-width:500px;
+            }
+            @media (max-width: 991px) {
+                max-width: 100%;
+                padding: 100px 80px;
+        }
+        @media (max-width: 600px) {
+                max-width: 100%;
+                padding: 80px 20px;
+        }
         }
    .img-section {
     position: absolute;
@@ -70,21 +97,30 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+    @media (max-width: 991px) {
+        display: none;
+    }
 }  
 }
 .left {
     left: 0;
     width: 34%;
+   
     img{
             transform: scaleX(-1);
             object-position: left center;
     }
 }
 .right {
-       right: -323px;
+       right: -349px;
     width: 65%;
-    height: 1011px;
+    height: 123.65vh;
     overflow: hidden;
+     @media (max-width: 1199px) {
+        right: -460px;
+    width: 79%;
+
+    }
         img{
             object-position: right center;
         }
@@ -122,23 +158,12 @@ p{
     @media (max-width: 991px) {
         flex-direction: column ;
         padding: 0 ;
-
-        &::before {
-        content: "" ;
-        display: block ;
-        width: 100% ;
-        height: 300px ; 
-        
-        background-image: url('../assets/images/bestseller-bg.png') ;
-        background-size: cover ;
-        background-position: left 25% ;
-        background-repeat: no-repeat;
-    }
     }
     .content-right {
     width: 100%;
     max-width: 850px; 
     padding: 100px; 
+        text-align: center;
     @media (max-width: 1200px) {
         padding: 100px 40px;
         max-width: 730px;
@@ -147,28 +172,17 @@ p{
 @media (max-width: 991px) {
         display: flex;
         flex-direction: column;
-        padding-top: 80px; 
-        padding-bottom: 80px;
         max-width: 100%;
     }
+    @media (max-width: 600px) {
+        padding: 80px 20px;
+     }
 .title {
     margin-bottom: 40px;
     line-height: 60px;
-    @media (max-width: 991px) {
-        position: absolute;
-        left: 35%;
-        top: 11%;
+    @media (max-width: 600px) {
+        font-size: 45px;
     }
-    @media (max-width: 850px) {
-        left: 30%;
-    }
-    @media (max-width: 768px) {
-        position: relative;
-        left: 0;
-        top: 0;
-        font-size: 40px;
-    }
-
 }
 .products-list {
       display: flex;
@@ -184,7 +198,7 @@ p{
     &:nth-last-child(-n+2){
         margin-bottom: 0;
     }
-    @media (max-width: 768px) {
+    @media (max-width: 480px) {
         width: 100%; 
         margin-bottom: 35px;
         &:nth-child(3){
@@ -225,12 +239,15 @@ p {
     width: 100%;
     padding: 100px 80px; 
     position: relative;
+     @media (max-width: 600px) {
+        padding: 80px 20px;
+     }
     h2 {
     text-align: center;
     margin-bottom: 40px;
-    @media (max-width: 768px) {
+    @media (max-width: 600px) {
         font-size: 42px;
-        margin-bottom: 30px;
+       // margin-bottom: 30px;
     }
 }
  .card {
@@ -302,8 +319,7 @@ h4 {
         z-index: 1;
             transform: scale(1.085);
             @media (max-width: 991px) {
-        transform: scale(1.15);
-        height: auto; 
+        display: none;
     }
             img{
                 object-fit: fill;
@@ -324,30 +340,41 @@ h4 {
         max-width: 725px;
 }
 @media (max-width: 991px) {
-        flex-direction: column;
-        align-items: center;
-        padding: 70px;
+        padding: 100px 80px;
+        width: 100%;
+        max-width: 100%;
     
 }
+@media (max-width: 768px) {
+        width: 100%;
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    @media (max-width: 768px) {padding: 80px 20px;}
      .text{
     text-align: center;
      p {
     max-width: 380px;
     margin-bottom: 32px; 
+     @media (max-width: 768px) {
+        max-width: 100%;
+     }
 }
     }
     h1 {
     font-size: 120px;
     margin-right: 30px;
       @media (max-width: 1199px) {
-        font-size: 70px;
+        font-size: 60px;
       }
-      @media (max-width: 991px) {
-        margin-right: 0;
-        margin-bottom: 30px;
+@media (max-width: 768px) {
+    margin-right: 0;
+    margin-bottom: 30px;
 }
- @media (max-width: 768px) {
-    font-size: 40px;
+ @media (max-width: 600px) {
+    font-size: 42px;
  }
 }
 }
@@ -357,8 +384,8 @@ h4 {
     width: 100%;
     padding: 100px 80px;
     background-color: #713A0D;
-    @media (max-width: 768px) {
-        padding:  60px 40px;
+    @media (max-width: 600px) {
+        padding:  80px 20px;
     }
     .container-1440{
         display: flex;
@@ -396,7 +423,7 @@ p{
         margin-bottom: 30px;
     }
     }
-    @media (max-width: 768px) {
+    @media (max-width: 480px) {
         width: 100%;
         margin-right: 0;
     }
@@ -454,8 +481,8 @@ p{
 .newsletter-content {
     max-width: 647px;
     padding: 80px;
-    @media (max-width: 768px) {
-        padding: 40px;
+    @media (max-width: 600px) {
+        padding: 80px 20px;
     }
     h2{
             font-size: 45px;

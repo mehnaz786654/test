@@ -13,6 +13,21 @@
         align-items: center;
         .container-1440{
             justify-content: space-between;
+    flex-direction: row;
+    .header-navigation{
+    display: flex;
+    flex: 1
+    }
+    .logo-section{
+        display: flex;
+    flex: 1;
+    justify-content: center;
+    }
+    .header-right-icons{
+        display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    }
         }
 }
 
@@ -41,12 +56,21 @@
     width: 130px; 
     height: 130px;
     object-fit: contain;
+    @media (max-width: 600px) {
+         width: 60px; 
+    height: 60px;
+    }
 }
 .header-right-icons{ 
+    .bag-wrapper{position: relative;}
     li {
     margin-left: 20px;
     width: 24px; 
     height: 24px;
+     @media (max-width: 600px) {
+        display: none;
+        &:last-child{display: block;}
+     }
     &:first-child {
     margin-left: 0;
 }
@@ -74,12 +98,26 @@ a{
 }
 .mobile-hamburger{display: none;
 }
-@media (max-width: 991px) {
+@media (max-width: 1200px) {
     .mobile-hamburger { display: block;}
     .header-left-links{
         display: none;
     }
   }
+  .bag-count{
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #063124;
+    top: 15px;
+    right: 0px;
+    font-size: 11px;
+    line-height: 16px;
+    font-family: "Open Sans", sans-serif;
+    text-align: center;
+
+}
 }
 .header.sticky {
     position: fixed;
@@ -91,6 +129,9 @@ a{
     .header-left-links li a {
     color: #073326;
 }
+ .bag-count{
+    background-color: #713a0d;
+ }
 .header-logo {
     width: 60px;
     height: 60px;
@@ -107,4 +148,150 @@ a{
 .icon-bag {
     background-image: url(../assets/icons/bag-green.svg) !important;
 }
+
+}
+.search-overlay {
+    position: absolute;
+    top: 180px;
+    left: 0;
+    width: 100%;
+    background: #FFFAF0;
+    display: none;
+    z-index: 5;
+    padding: 30px 20px;
+    text-align: center;
+    h3{
+            color: #073326;
+    font-size: 35px;
+    margin-bottom: 25px;
+    }
+        .search-input-wrapper{width: 800px;
+    height: 46px;
+    margin: 0 auto;
+    border: 1px solid #713A0D;
+    position: relative;
+    input{
+    width: 100%;
+    padding: 0px 20px;
+    border: none;
+    font-family: "Open Sans";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    outline: none;
+    line-height: 24px;
+    height: 100%;
+    color: #073326;
+    background: #FFFAF0;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.08);
+}
+span{position: absolute;
+    right: 15px;
+    cursor: pointer;
+    display: flex
+;
+    align-items: center;
+    top: 25%;}
+input::placeholder{
+    color: #073326;
+    border: none;
+}
+        }
+}
+.nav-link {
+    position: relative;
+    &::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #073326;
+    transition: width 0.3s ease;
+}
+&:hover::after {
+    width: 100%;
+}
+}
+.dropdown-menu {
+    position: absolute;
+    top: 49px;     
+    left: 0;
+    background-color: #FFFAF0;
+    list-style: none;
+    padding: 30px;  
+    display: none; 
+        width: 250px;
+}
+
+.dropdown-menu li {
+    padding-bottom: 10px;
+    text-align: center;
+        margin: 0 !important;
+        &:last-child{
+            padding-bottom: 0;
+        }
+     a{
+           text-decoration: none;
+    font-size: 14px;
+    text-transform: capitalize !important;
+    font-family: "Open Sans", sans-serif;
+    color: #073326;
+    line-height: 21px;
+     }
+}
+.nav-link:hover .dropdown-menu {
+    display: block;
+}
+
+.big-area{
+    position: static;
+}
+.big-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #FFFAF0;
+    padding: 30px;
+    display: none;
+    z-index: 999;
+    .container {
+    display: flex;
+    justify-content: space-between;
+}
+.column {
+    flex: 1;
+    text-align: center;
+    margin-left: 30px;
+    &:first-child{margin-left: 0;}
+     h3 {
+        color: #073326;
+    margin-bottom: 20px;
+    font-family: "Open Sans";
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 21px;
+}
+ul li {
+    padding-bottom: 20px;
+    margin: 0;
+    a {
+        color: #073326;
+    font-size: 14px;
+    text-transform: capitalize;
+    line-height: 21px;
+    font-family: "Open Sans";
+}
+}
+}
+}
+.big-area:hover .big-menu {
+    display: block;
+}
+.big-area:hover::after {
+    width: 107px;
+    top: 60%;
+    left: 30px;
 }
