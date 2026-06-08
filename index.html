@@ -250,7 +250,7 @@
 <div class="three-column-slider-section">
     <div class="container-1320">
         <h2>Meet Our Rituals</h2>
-        <div class="mySwiper" style="overflow: hidden;">
+        <div class="swiper-three-column-slider" style="overflow: hidden;">
             <div class="swiper-wrapper">
                 <div class="card swiper-slide">
                     <div class="image-section">
@@ -305,8 +305,8 @@
                 
 
             </div>
-            <div class="slider-arrow-prev"></div>
-            <div class="slider-arrow-next"></div>
+            <div class="slider-arrow-prev three-column-slider-btn-prev"></div>
+            <div class="slider-arrow-next three-column-slider-btn-next"></div>
 </div>
         </div>
     </div>
@@ -441,11 +441,11 @@
      <script>
 
     //three column section slider
-     var swiper = new Swiper(".mySwiper", {
+     var swiper = new Swiper(".swiper-three-column-slider", {
       
       navigation: {
-        nextEl: ".slider-arrow-next",
-        prevEl: ".slider-arrow-prev",
+        nextEl: ".three-column-slider-btn-next",
+        prevEl: ".three-column-slider-btn-prev",
       },
       breakpoints: {
         480: {
