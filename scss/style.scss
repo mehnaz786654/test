@@ -3,48 +3,47 @@
 @import 'header';
 @import 'hero';
  
-.story-section {
+.full-image-section {
   width: 100%;
     background-color: #713A0D;
-    padding: 100px 80px;
-    @media (max-width: 991px) {
-         padding: 80px 40px;
+    padding-top: 100px;
+    padding-bottom:40px;
+     @media (max-width: 768px) {
+         padding: 40px 0;
     }
-     @media (max-width: 600px) {
-         padding: 80px 20px;
-    }
-    .story-top-img-section {
+    .img-section {
     width: 100%;
     display: flex;
-    justify-content: center;
-    margin-bottom: 40px; 
+    justify-content: center; 
 }
-.story-three-column-section {
-    justify-content: center;
+}
+.three-column-section{
+    background-color: #713A0D;
+    padding-bottom: 60px;
+    @media (max-width: 768px) {
+        padding-bottom: 0;
+    }
+    ul{justify-content: center;
     flex-direction: row;
     display: flex;
-    flex-wrap: wrap;
-    .story-column {
-    margin-right: 40px; 
+    flex-wrap: wrap;}
+    ul li {
+    margin-left: 40px; 
     display: flex;
     flex-direction: column;
     align-items: center;    
     text-align: center; 
-    width: calc((100% - 80px) / 3);
+    width: calc(33.3333% - 40px);
+    margin-bottom: 40px;
+    &:first-child{
+        margin-left:0;
+    }
     @media (max-width: 800px) {
-        width: calc((100% - 40px) / 2);
-        margin-bottom: 40px;
-        &:nth-child(2){
-            margin-right: 0;
-        }
+        width: calc(50% - 40px);
     }
     @media (max-width: 480px) {
             width: 100%;
-        margin-bottom: 40px;
-        margin-right: 0;
-    }
-    &:last-child{
-        margin: 0;
+        margin-left: 0;
     }
     .img-section {
     width: 200px;       
@@ -63,14 +62,13 @@
  }  
 }
 }
-}
-.benefits-section{
+.centered-content-section{
     width: 100%;
     position: relative;
     background: 
         linear-gradient(180deg, #073326 0%, #022119 100%);
         overflow: hidden;
-        .content-center{
+        .content{
             max-width:600px;
             width: 100%;
             margin: 0 auto;
@@ -81,11 +79,10 @@
             }
             @media (max-width: 991px) {
                 max-width: 100%;
-                padding: 100px 80px;
+                padding: 100px 40px;
         }
-        @media (max-width: 600px) {
-                max-width: 100%;
-                padding: 80px 20px;
+        @media (max-width: 768px) {
+            padding: 40px 20px;
         }
         }
    .img-section {
@@ -125,7 +122,7 @@
             object-position: right center;
         }
 }
-.content-center{ h3{
+.content{ h3{
     font-size: 35px;
     line-height: 35px;
     text-transform: none;
@@ -162,10 +159,10 @@ p{
     .content-right {
     width: 100%;
     max-width: 850px; 
-    padding: 100px; 
+        padding: 100px 100px 40px 100px; 
         text-align: center;
     @media (max-width: 1200px) {
-        padding: 100px 40px;
+        padding: 100px 40px 40px 40px;
         max-width: 730px;
 }
 
@@ -174,8 +171,8 @@ p{
         flex-direction: column;
         max-width: 100%;
     }
-    @media (max-width: 600px) {
-        padding: 80px 20px;
+    @media (max-width: 768px) {
+        padding: 40px 20px 0 20px;
      }
 .title {
     margin-bottom: 40px;
@@ -184,36 +181,37 @@ p{
         font-size: 45px;
     }
 }
-.products-list {
+ul {
       display: flex;
     flex-wrap: wrap;
-    margin-left: -15px;
-    margin-right: -15px; 
-    .product-card {
-    width: 50%;
-    padding-left: 15px;
-    padding-right: 15px;
+    justify-content: center; 
+    li{
+        width: calc(50% - 30px);
+    margin-left: 30px;
     margin-bottom: 60px;
     text-align: center;
-    &:nth-last-child(-n+2){
-        margin-bottom: 0;
+    &:first-child, &:nth-child(3){
+        margin-left: 0;
     }
+    @media (max-width: 768px) {
+ margin-bottom: 40px;
+    }
+    
     @media (max-width: 480px) {
         width: 100%; 
-        margin-bottom: 35px;
-        &:nth-child(3){
-        margin-bottom: 35px !important;
-    }
+        margin-left: 0;
       
     }
     .img-section {
     width: 100%;
     max-width: 310px;
-    height: 200px;
+    max-height: 200px;
+    height: 25.2vw;
     overflow: hidden;
     margin: 0 auto 30px auto;
-    @media (max-width: 768px) {
-        max-width: 100% ; 
+
+    @media (max-width: 480px) {
+        height: 42.2vw;
     }
 }
 h4 {
@@ -237,17 +235,16 @@ p {
 .three-column-slider-section {
     background-color: #713A0D;;
     width: 100%;
-    padding: 100px 80px; 
+    padding: 100px 0; 
     position: relative;
-     @media (max-width: 600px) {
-        padding: 80px 20px;
+     @media (max-width: 768px) {
+        padding: 40px 0;
      }
     h2 {
     text-align: center;
     margin-bottom: 40px;
     @media (max-width: 600px) {
         font-size: 42px;
-       // margin-bottom: 30px;
     }
 }
  .card {
@@ -257,9 +254,16 @@ p {
     }
     .image-section {
     width: 100%;
-    height: 270px;
+    max-height: 270px;
+    height: 20vw;
     overflow: hidden;
     margin-bottom: 30px;
+    @media (max-width: 768px) {
+         height: 29vw;
+    }
+    @media (max-width: 480px) {
+         height: 58vw;
+    }
 }
 .content {
     width: 100%;
@@ -284,19 +288,22 @@ h4 {
     background-position: center;
     background-size: contain;
     position: absolute;
-    top: 50%; 
+    top: calc(50% - 70px); 
     z-index: 10;
     cursor: pointer;
-    @media (max-width: 500px) {
-        top: 40%;
-    }
 }
 .slider-arrow-next {
     right: 20px;
+     @media (max-width: 1200px) {
+        right: 0px;
+     }
 }
 .slider-arrow-prev {
     left: 20px;
     transform: rotate(180deg); 
+    @media (max-width: 1200px) {
+        left: 0px;
+     }
 }
 .slider-arrow-prev:hover,
 .slider-arrow-next:hover {
@@ -340,7 +347,7 @@ h4 {
         max-width: 725px;
 }
 @media (max-width: 991px) {
-        padding: 100px 80px;
+        padding: 100px 0;
         width: 100%;
         max-width: 100%;
     
@@ -351,8 +358,8 @@ h4 {
         display: flex;
         flex-direction: column;
         align-items: center;
+        padding: 40px 0;
     }
-    @media (max-width: 768px) {padding: 80px 20px;}
      .text{
     text-align: center;
      p {
@@ -382,13 +389,14 @@ h4 {
 
 .half-heading-half-product-section {
     width: 100%;
-    padding: 100px 80px;
+    padding: 100px 0 70px 0;
     background-color: #713A0D;
-    @media (max-width: 600px) {
-        padding:  80px 20px;
+    @media (max-width: 768px) {
+        padding:  40px 0 10px 0;
     }
-    .container-1440{
+    .container-1320{
         display: flex;
+        justify-content: center;
         @media (max-width: 991px) {
             flex-wrap: wrap;
         }
@@ -397,7 +405,15 @@ h4 {
 margin-right: 0;
     }
 }
-.text-card{ 
+.heading{ 
+    margin-right: 30px;
+    width: 268px;
+    @media (max-width: 991px) {
+    margin-bottom: 30px;
+    width: 100%;
+    margin-right: 0px;
+    
+}
     h3 {
         font-size: 45px;
     margin-bottom: 30px;
@@ -406,32 +422,45 @@ margin-right: 0;
 p{
         margin-bottom: 60px;
 }
-}
-        .text-card, 
-.image-card {
+} 
+.product-section{
+    position: relative;
+        width: calc(100% - 298px);
+         @media (max-width: 991px) {
+            width:100%;
+         }
+
+ul {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+        flex-wrap: wrap;
+li {
     margin-right: 30px;
-    width: 299px;
-    @media (max-width: 991px) {
-    width: calc((100% - 60px) / 3);
-    }
-    @media (max-width: 800px) {
-    width: calc((100% - 30px) / 2);
-    &:nth-child(3){
+    width: calc(33.3333% - 30px);
+    margin-bottom: 30px;
+    &:last-child{
         margin-right: 0;
     }
-    &:nth-child(3), &:nth-child(2) {
-        margin-bottom: 30px;
-    }
+    @media (max-width: 768px) {
+    width: calc(50% - 30px);
     }
     @media (max-width: 480px) {
         width: 100%;
         margin-right: 0;
     }
      .img-section {
-    width: 100%;
-    height: 229px;
+    max-width: 329px;
+    max-height: 229px;
+    height: 17vw;
     overflow: hidden;
     margin-bottom: 20px;
+    @media (max-width: 768px) {
+        height: 26vw;
+    }
+     @media (max-width: 480px) {
+        height: 47vw;
+    }
 }
     .content{
  h3{
@@ -465,13 +494,10 @@ p{
     }
 }
     }
-}
-@media (max-width: 991px) {
-    .text-card{margin-bottom: 30px;
-    width: 100%;
     }
 }
     }
+}
 }
 .newsletter-section {
     width: 100%;
